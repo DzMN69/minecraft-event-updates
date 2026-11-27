@@ -1,0 +1,12 @@
+name = "Event Content"
+version = "0.2.3"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index-c37f61935ebcb2f0.toml"
+hash-format = "sha256"
+hash = "c37f61935ebcb2f08261b8f539d2e1eefd761d3823ec9ceb1858e5d4cb533de1"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"

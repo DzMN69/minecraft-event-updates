@@ -1,0 +1,5 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/event-content-0.2.3.jar"
+hash = "4f3839873ffe9c41d49f8ebed134122741925c1acc9bd276d22ced4fc4ba66b0"
