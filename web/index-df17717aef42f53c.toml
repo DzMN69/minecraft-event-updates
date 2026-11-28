@@ -1,0 +1,9 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/event-content-0.2.12.jar"
+hash = "48cc9515ba86801caa154f838679f93da6f79f87a294a7a9963f5263f34ec9f1"
+
+[[files]]
+file = "mods/idea-forge-0.2.12.jar"
+hash = "2255bae8ee63d7f9a53c3b309a402c3a37c57476ab7d05f1619ab2b31746e6da"
