@@ -1,11 +1,11 @@
 name = "Minecraft Event Updates"
-version = "event-0.2.15-forge-0.2.12"
+version = "event-0.2.16-forge-0.2.12"
 pack-format = "packwiz:1.1.0"
 
 [index]
-file = "index-856faace5adc7163.toml"
+file = "index-6a9165890534f6f5.toml"
 hash-format = "sha256"
-hash = "856faace5adc7163fb213371d8fe255bfa2019a157edd052bee3b253223c938a"
+hash = "6a9165890534f6f5d0ae2f8bb719a7bd6134b2f388bc876dfbf76b6f0dd6b623"
 
 [versions]
 minecraft = "1.21.1"
